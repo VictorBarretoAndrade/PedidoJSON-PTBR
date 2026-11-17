@@ -1,0 +1,133 @@
+{
+  "info": {
+    "data": "2026-11-16 11:08",
+    "modelo_base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adaptador": "outputs/mvp",
+    "tamanho_adaptador_mb": 70.5,
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "threads_cpu": 14,
+    "max_new_tokens": 512,
+    "few_shot": "3 exemplos fixos do treino (ver few_shot_ids.json)"
+  },
+  "metricas": {
+    "Teste sintético (cardápios não vistos no treino)": {
+      "a": {
+        "n": 100,
+        "json_valido": 0.96,
+        "schema_ok": 0.13,
+        "acerto_exato": 0.0,
+        "item_precisao": 0.09259259259259259,
+        "item_recall": 0.020080321285140562,
+        "item_f1": 0.033003300330033,
+        "produto_f1": 0.10561056105610558,
+        "alucinacao": 0.3888888888888889,
+        "itens_previstos": 54,
+        "nao_enc_recall": 0.03333333333333333,
+        "nao_enc_precisao": 0.09090909090909091,
+        "nao_enc_total_ouro": 30,
+        "obs_geral_presenca": 0.72,
+        "itens_ouro": 249
+      },
+      "b": {
+        "n": 100,
+        "json_valido": 1.0,
+        "schema_ok": 0.91,
+        "acerto_exato": 0.25,
+        "item_precisao": 0.5193798449612403,
+        "item_recall": 0.5381526104417671,
+        "item_f1": 0.5285996055226825,
+        "produto_f1": 0.7179487179487178,
+        "alucinacao": 0.08914728682170543,
+        "itens_previstos": 258,
+        "nao_enc_recall": 0.1,
+        "nao_enc_precisao": 0.15789473684210525,
+        "nao_enc_total_ouro": 30,
+        "obs_geral_presenca": 0.3,
+        "itens_ouro": 249
+      },
+      "c": {
+        "n": 100,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.41,
+        "item_precisao": 0.7596899224806202,
+        "item_recall": 0.7871485943775101,
+        "item_f1": 0.7731755424063116,
+        "produto_f1": 0.8915187376725838,
+        "alucinacao": 0.01937984496124031,
+        "itens_previstos": 258,
+        "nao_enc_recall": 0.16666666666666666,
+        "nao_enc_precisao": 0.3333333333333333,
+        "nao_enc_total_ouro": 30,
+        "obs_geral_presenca": 0.84,
+        "itens_ouro": 249
+      },
+      "d": {
+        "n": 100,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.43,
+        "item_precisao": 0.7747035573122529,
+        "item_recall": 0.7871485943775101,
+        "item_f1": 0.7808764940239044,
+        "produto_f1": 0.9003984063745019,
+        "alucinacao": 0.0,
+        "itens_previstos": 253,
+        "nao_enc_recall": 0.3333333333333333,
+        "nao_enc_precisao": 0.5,
+        "nao_enc_total_ouro": 30,
+        "obs_geral_presenca": 0.84,
+        "itens_ouro": 249,
+        "retentativas": 0.0,
+        "fallback": 0.0
+      }
+    }
+  },
+  "latencia": {
+    "gpu": {
+      "a": {
+        "n": 20,
+        "media_s": 2.1081561399972997,
+        "p95_s": 3.684665400069207
+      },
+      "b": {
+        "n": 20,
+        "media_s": 2.7901123349554835,
+        "p95_s": 4.393668300006539
+      },
+      "c": {
+        "n": 20,
+        "media_s": 2.2607109350152315,
+        "p95_s": 3.1440386998001486
+      },
+      "d": {
+        "n": 20,
+        "media_s": 2.1589793149614707,
+        "p95_s": 3.190605300012976
+      }
+    },
+    "cpu": {
+      "a": {
+        "n": 3,
+        "media_s": 22.365262300008908,
+        "p95_s": 31.628520800033584
+      },
+      "b": {
+        "n": 3,
+        "media_s": 35.88836046673047,
+        "p95_s": 39.74417750001885
+      },
+      "c": {
+        "n": 3,
+        "media_s": 25.09558536671102,
+        "p95_s": 29.382426200201735
+      },
+      "d": {
+        "n": 3,
+        "media_s": 24.948529033300776,
+        "p95_s": 29.184356200043112
+      }
+    }
+  }
+}

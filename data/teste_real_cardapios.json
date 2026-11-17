@@ -1,0 +1,327 @@
+[
+  {
+    "id": "exemplo-hamburgueria",
+    "produtos": [
+      {
+        "nome": "X-Burguer",
+        "tamanhos": []
+      },
+      {
+        "nome": "X-Salada",
+        "tamanhos": []
+      },
+      {
+        "nome": "X-Bacon",
+        "tamanhos": []
+      },
+      {
+        "nome": "X-Tudo",
+        "tamanhos": []
+      },
+      {
+        "nome": "Batata Frita",
+        "tamanhos": [
+          "P",
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Onion Rings",
+        "tamanhos": [
+          "P",
+          "G"
+        ]
+      },
+      {
+        "nome": "Coca-Cola Lata",
+        "tamanhos": []
+      },
+      {
+        "nome": "Coca-Cola Zero Lata",
+        "tamanhos": []
+      },
+      {
+        "nome": "Guaraná Lata",
+        "tamanhos": []
+      },
+      {
+        "nome": "Água sem Gás",
+        "tamanhos": []
+      }
+    ]
+  },
+  {
+    "id": "pizzaria-bella",
+    "produtos": [
+      {
+        "nome": "Pizza Calabresa",
+        "tamanhos": [
+          "Brotinho",
+          "Média",
+          "Grande",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Pizza Mussarela",
+        "tamanhos": [
+          "Brotinho",
+          "Média",
+          "Grande",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Pizza Frango com Catupiry",
+        "tamanhos": [
+          "Brotinho",
+          "Média",
+          "Grande",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Pizza Portuguesa",
+        "tamanhos": [
+          "Brotinho",
+          "Média",
+          "Grande",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Pizza Marguerita",
+        "tamanhos": [
+          "Brotinho",
+          "Média",
+          "Grande",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Calzone de Presunto e Queijo",
+        "tamanhos": [
+          "Único"
+        ]
+      },
+      {
+        "nome": "Coca-Cola 2L",
+        "tamanhos": []
+      },
+      {
+        "nome": "Guaraná Antarctica 2L",
+        "tamanhos": []
+      },
+      {
+        "nome": "Cerveja Heineken Long Neck",
+        "tamanhos": []
+      }
+    ]
+  },
+  {
+    "id": "acai-do-bom",
+    "produtos": [
+      {
+        "nome": "Copo de Açaí Tradicional",
+        "tamanhos": [
+          "300ml",
+          "500ml",
+          "700ml"
+        ]
+      },
+      {
+        "nome": "Copo de Açaí Zero",
+        "tamanhos": [
+          "300ml",
+          "500ml"
+        ]
+      },
+      {
+        "nome": "Barca de Açaí",
+        "tamanhos": [
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Creme de Cupuaçu",
+        "tamanhos": [
+          "300ml",
+          "500ml"
+        ]
+      },
+      {
+        "nome": "Vitamina de Açaí",
+        "tamanhos": [
+          "500ml"
+        ]
+      },
+      {
+        "nome": "Água com Gás",
+        "tamanhos": []
+      },
+      {
+        "nome": "Água sem Gás",
+        "tamanhos": []
+      }
+    ]
+  },
+  {
+    "id": "sushi-house",
+    "produtos": [
+      {
+        "nome": "Combo Salmão 20 Peças",
+        "tamanhos": []
+      },
+      {
+        "nome": "Combo Casal 40 Peças",
+        "tamanhos": []
+      },
+      {
+        "nome": "Temaki Filadélfia",
+        "tamanhos": []
+      },
+      {
+        "nome": "Temaki Salmão Grelhado",
+        "tamanhos": []
+      },
+      {
+        "nome": "Hot Roll",
+        "tamanhos": [
+          "8 unidades",
+          "16 unidades"
+        ]
+      },
+      {
+        "nome": "Yakisoba Tradicional",
+        "tamanhos": [
+          "Individual",
+          "Família"
+        ]
+      },
+      {
+        "nome": "Sunomono",
+        "tamanhos": []
+      },
+      {
+        "nome": "Rolinho Primavera de Queijo",
+        "tamanhos": []
+      },
+      {
+        "nome": "Schweppes Citrus Lata",
+        "tamanhos": []
+      },
+      {
+        "nome": "Coca-Cola Lata",
+        "tamanhos": []
+      }
+    ]
+  },
+  {
+    "id": "marmitaria-da-tia",
+    "produtos": [
+      {
+        "nome": "Marmitex Frango Grelhado",
+        "tamanhos": [
+          "P",
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Marmitex Bife Acebolado",
+        "tamanhos": [
+          "P",
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Marmitex Feijoada",
+        "tamanhos": [
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Marmitex Parmegiana de Carne",
+        "tamanhos": [
+          "M",
+          "G"
+        ]
+      },
+      {
+        "nome": "Porção de Torresmo",
+        "tamanhos": [
+          "P",
+          "G"
+        ]
+      },
+      {
+        "nome": "Suco de Laranja Natural",
+        "tamanhos": [
+          "300ml",
+          "500ml"
+        ]
+      },
+      {
+        "nome": "Coca-Cola Lata",
+        "tamanhos": []
+      },
+      {
+        "nome": "Pudim de Leite",
+        "tamanhos": []
+      }
+    ]
+  },
+  {
+    "id": "padaria-pao-quente",
+    "produtos": [
+      {
+        "nome": "Pão na Chapa",
+        "tamanhos": []
+      },
+      {
+        "nome": "Misto Quente",
+        "tamanhos": []
+      },
+      {
+        "nome": "Pão de Queijo",
+        "tamanhos": [
+          "P",
+          "G"
+        ]
+      },
+      {
+        "nome": "Coxinha de Frango",
+        "tamanhos": []
+      },
+      {
+        "nome": "Café Expresso",
+        "tamanhos": [
+          "Curto",
+          "Longo"
+        ]
+      },
+      {
+        "nome": "Pingado",
+        "tamanhos": [
+          "Copo Americano",
+          "Caneca"
+        ]
+      },
+      {
+        "nome": "Suco de Maracujá",
+        "tamanhos": [
+          "300ml",
+          "500ml"
+        ]
+      },
+      {
+        "nome": "Fatia de Bolo de Cenoura",
+        "tamanhos": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+// Formato do teste real: uma linha JSON por pedido. Linhas que começam com // são ignoradas.
+// "cardapio_id" aponta para um cardápio em data/teste_real_cardapios.json (ou use "cardapio": {...} embutido).
+// A linha abaixo é o exemplo do enunciado e tem "_exemplo": true, então NÃO entra na avaliação. Apague-a ou mantenha.
+{"_exemplo": true, "id": "real-000", "cardapio_id": "exemplo-hamburgueria", "pedido": "manda 2 x burguer sem cebola, uma batata grande e duas coca zero. a do meu filho sem picles", "rotulo": {"itens": [{"produto": "X-Burguer", "quantidade": 2, "tamanho": null, "adicionar": [], "remover": ["cebola"], "observacao": "um deles sem picles"}, {"produto": "Batata Frita", "quantidade": 1, "tamanho": "G", "adicionar": [], "remover": [], "observacao": null}, {"produto": "Coca-Cola Zero Lata", "quantidade": 2, "tamanho": null, "adicionar": [], "remover": [], "observacao": null}], "nao_encontrados": [], "observacao_geral": null}}

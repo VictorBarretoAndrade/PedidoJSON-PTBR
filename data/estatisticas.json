@@ -1,0 +1,65 @@
+{
+  "treino": {
+    "exemplos": 4000,
+    "cardapios": 120,
+    "itens": 9980,
+    "categorias": {
+      "hamburgueria": 667,
+      "pizzaria": 667,
+      "japones": 667,
+      "acai": 667,
+      "marmita": 666,
+      "farmacia_mercado": 666
+    },
+    "flags": {
+      "tem_fora": 992,
+      "tem_tamanho_omitido": 903,
+      "tem_typo": 1392,
+      "tem_ambiguo": 454
+    }
+  },
+  "validacao": {
+    "exemplos": 500,
+    "cardapios": 30,
+    "itens": 1255,
+    "categorias": {
+      "hamburgueria": 84,
+      "pizzaria": 84,
+      "japones": 83,
+      "acai": 83,
+      "marmita": 83,
+      "farmacia_mercado": 83
+    },
+    "flags": {
+      "tem_fora": 126,
+      "tem_typo": 162,
+      "tem_tamanho_omitido": 76,
+      "tem_ambiguo": 53
+    },
+    "produtos_distintos": 52,
+    "produtos_nunca_vistos_no_treino": 31,
+    "pedidos_identicos_ao_treino": 0
+  },
+  "teste": {
+    "exemplos": 500,
+    "cardapios": 30,
+    "itens": 1190,
+    "categorias": {
+      "hamburgueria": 84,
+      "pizzaria": 84,
+      "japones": 83,
+      "acai": 83,
+      "marmita": 83,
+      "farmacia_mercado": 83
+    },
+    "flags": {
+      "tem_ambiguo": 55,
+      "tem_fora": 118,
+      "tem_tamanho_omitido": 66,
+      "tem_typo": 195
+    },
+    "produtos_distintos": 52,
+    "produtos_nunca_vistos_no_treino": 31,
+    "pedidos_identicos_ao_treino": 0
+  }
+}

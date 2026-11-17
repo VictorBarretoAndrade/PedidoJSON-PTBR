@@ -1,0 +1,205 @@
+{
+  "info": {
+    "data": "2026-11-17 03:15",
+    "modelo_base": "Qwen/Qwen2.5-1.5B-Instruct",
+    "adaptador": "outputs/adaptador",
+    "tamanho_adaptador_mb": 70.5,
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "threads_cpu": 14,
+    "max_new_tokens": 512,
+    "few_shot": "3 exemplos fixos do treino (ver few_shot_ids.json)"
+  },
+  "metricas": {
+    "Teste sintético (cardápios não vistos no treino)": {
+      "a": {
+        "n": 500,
+        "json_valido": 0.974,
+        "schema_ok": 0.168,
+        "acerto_exato": 0.006,
+        "item_precisao": 0.2953020134228188,
+        "item_recall": 0.07394957983193277,
+        "item_f1": 0.11827956989247312,
+        "produto_f1": 0.2043010752688172,
+        "alucinacao": 0.2651006711409396,
+        "itens_previstos": 298,
+        "nao_enc_recall": 0.010582010582010581,
+        "nao_enc_precisao": 0.03076923076923077,
+        "nao_enc_total_ouro": 189,
+        "obs_geral_presenca": 0.678,
+        "itens_ouro": 1190
+      },
+      "b": {
+        "n": 500,
+        "json_valido": 1.0,
+        "schema_ok": 0.944,
+        "acerto_exato": 0.168,
+        "item_precisao": 0.527992277992278,
+        "item_recall": 0.45966386554621846,
+        "item_f1": 0.4914645103324348,
+        "produto_f1": 0.6666666666666666,
+        "alucinacao": 0.1554054054054054,
+        "itens_previstos": 1036,
+        "nao_enc_recall": 0.2328042328042328,
+        "nao_enc_precisao": 0.12429378531073447,
+        "nao_enc_total_ouro": 189,
+        "obs_geral_presenca": 0.42,
+        "itens_ouro": 1190
+      },
+      "c": {
+        "n": 500,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.858,
+        "item_precisao": 0.9686971235194586,
+        "item_recall": 0.9621848739495799,
+        "item_f1": 0.9654300168634065,
+        "produto_f1": 0.9679595278246206,
+        "alucinacao": 0.00338409475465313,
+        "itens_previstos": 1182,
+        "nao_enc_recall": 0.8412698412698413,
+        "nao_enc_precisao": 0.7910447761194029,
+        "nao_enc_total_ouro": 189,
+        "obs_geral_presenca": 0.986,
+        "itens_ouro": 1190
+      },
+      "d": {
+        "n": 500,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.862,
+        "item_precisao": 0.9719864176570459,
+        "item_recall": 0.9621848739495799,
+        "item_f1": 0.967060810810811,
+        "produto_f1": 0.9695945945945946,
+        "alucinacao": 0.0,
+        "itens_previstos": 1178,
+        "nao_enc_recall": 0.8518518518518519,
+        "nao_enc_precisao": 0.7853658536585366,
+        "nao_enc_total_ouro": 189,
+        "obs_geral_presenca": 0.986,
+        "itens_ouro": 1190,
+        "retentativas": 0.0,
+        "fallback": 0.0
+      }
+    },
+    "Teste externo (pedidos gerados por outro LLM, revisados à mão)": {
+      "a": {
+        "n": 150,
+        "json_valido": 0.98,
+        "schema_ok": 0.13333333333333333,
+        "acerto_exato": 0.02,
+        "item_precisao": 0.28,
+        "item_recall": 0.045307443365695796,
+        "item_f1": 0.07799442896935933,
+        "produto_f1": 0.15598885793871867,
+        "alucinacao": 0.22,
+        "itens_previstos": 50,
+        "nao_enc_recall": 0.0,
+        "nao_enc_precisao": 0.0,
+        "nao_enc_total_ouro": 45,
+        "obs_geral_presenca": 0.6733333333333333,
+        "itens_ouro": 309
+      },
+      "b": {
+        "n": 150,
+        "json_valido": 1.0,
+        "schema_ok": 0.8666666666666667,
+        "acerto_exato": 0.11333333333333333,
+        "item_precisao": 0.47058823529411764,
+        "item_recall": 0.41423948220064727,
+        "item_f1": 0.44061962134251287,
+        "produto_f1": 0.746987951807229,
+        "alucinacao": 0.10661764705882353,
+        "itens_previstos": 272,
+        "nao_enc_recall": 0.26666666666666666,
+        "nao_enc_precisao": 0.23529411764705882,
+        "nao_enc_total_ouro": 45,
+        "obs_geral_presenca": 0.41333333333333333,
+        "itens_ouro": 309
+      },
+      "c": {
+        "n": 150,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.6133333333333333,
+        "item_precisao": 0.7889908256880734,
+        "item_recall": 0.8349514563106796,
+        "item_f1": 0.8113207547169812,
+        "produto_f1": 0.9654088050314465,
+        "alucinacao": 0.0,
+        "itens_previstos": 327,
+        "nao_enc_recall": 0.8,
+        "nao_enc_precisao": 0.8780487804878049,
+        "nao_enc_total_ouro": 45,
+        "obs_geral_presenca": 0.9266666666666666,
+        "itens_ouro": 309
+      },
+      "d": {
+        "n": 150,
+        "json_valido": 1.0,
+        "schema_ok": 1.0,
+        "acerto_exato": 0.6466666666666666,
+        "item_precisao": 0.8042813455657493,
+        "item_recall": 0.8511326860841424,
+        "item_f1": 0.8270440251572327,
+        "produto_f1": 0.9654088050314465,
+        "alucinacao": 0.0,
+        "itens_previstos": 327,
+        "nao_enc_recall": 0.8,
+        "nao_enc_precisao": 0.8780487804878049,
+        "nao_enc_total_ouro": 45,
+        "obs_geral_presenca": 0.9266666666666666,
+        "itens_ouro": 309,
+        "retentativas": 0.0,
+        "fallback": 0.0
+      }
+    }
+  },
+  "latencia": {
+    "gpu": {
+      "a": {
+        "n": 50,
+        "media_s": 1.9339121400002477,
+        "p95_s": 4.199074100000871
+      },
+      "b": {
+        "n": 50,
+        "media_s": 2.1196549680001042,
+        "p95_s": 3.8759262999992643
+      },
+      "c": {
+        "n": 50,
+        "media_s": 2.0760224320000997,
+        "p95_s": 3.32975030000307
+      },
+      "d": {
+        "n": 50,
+        "media_s": 2.1262326840000605,
+        "p95_s": 3.737654600001406
+      }
+    },
+    "cpu": {
+      "a": {
+        "n": 10,
+        "media_s": 26.926532429999497,
+        "p95_s": 63.959860499999195
+      },
+      "b": {
+        "n": 10,
+        "media_s": 35.45653366000006,
+        "p95_s": 54.33004150000124
+      },
+      "c": {
+        "n": 10,
+        "media_s": 26.897030710000035,
+        "p95_s": 45.99625039999955
+      },
+      "d": {
+        "n": 10,
+        "media_s": 26.8932650200004,
+        "p95_s": 45.8617505000002
+      }
+    }
+  }
+}

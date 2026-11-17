@@ -1,0 +1,13 @@
+# PyTorch com CUDA: instale antes, conforme sua GPU (https://pytorch.org/get-started/locally/)
+# ex.: pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch>=2.6
+transformers==5.23.0
+peft==0.21.3
+trl==1.18.0
+datasets==5.2.0
+accelerate==1.15.0
+pydantic==2.14.3
+gradio==6.32.0
+matplotlib==3.11.2
+huggingface_hub==2.4.0
+pytest==9.2.0

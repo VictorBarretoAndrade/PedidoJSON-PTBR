@@ -1,0 +1,13 @@
+[
+  {
+    "id": "exemplo-hamburgueria",
+    "produtos": [
+      {"nome": "X-Burguer", "tamanhos": []},
+      {"nome": "X-Tudo", "tamanhos": []},
+      {"nome": "Batata Frita", "tamanhos": ["P", "M", "G"]},
+      {"nome": "Coca-Cola Lata", "tamanhos": []},
+      {"nome": "Coca-Cola Zero Lata", "tamanhos": []},
+      {"nome": "Guaraná Lata", "tamanhos": []}
+    ]
+  }
+]

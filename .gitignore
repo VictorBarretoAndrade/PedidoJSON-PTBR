@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+logs/
+.pytest_cache/
+data/teste_real.jsonl.bak
+hf/
+.gradio/
+.claude/
+STATUS_E_HUGGINGFACE.md
