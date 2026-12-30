@@ -1,11 +1,11 @@
-"""Injeta no README os números que saíram das execuções (nada é digitado à mão).
+"""Injeta no README.pt-BR.md os números que saíram das execuções (nada é digitado à mão).
 
 Fontes:
   results/metricas.md      -> bloco METRICAS
   results/treino_info.json -> bloco TREINO
   data/estatisticas.json   -> bloco DADOS
 
-Uso: python atualizar_readme.py [--readme README.md] [--resultados results]
+Uso: python atualizar_readme.py [--readme README.pt-BR.md] [--resultados results]
 """
 from __future__ import annotations
 
@@ -72,7 +72,7 @@ def substituir(texto: str, nome: str, conteudo: str) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--readme", default="README.md")
+    ap.add_argument("--readme", default="README.pt-BR.md")
     ap.add_argument("--resultados", default="results")
     ap.add_argument("--estatisticas", default="data/estatisticas.json")
     args = ap.parse_args()
