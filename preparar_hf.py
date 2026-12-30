@@ -148,6 +148,45 @@ interface (campo de cardápio + pedido → JSON), com 3 exemplos prontos e um li
 pasta [`demo/`]({HF}/{usuario}/{REPO_MODELO}/tree/main/demo) deste repositório."""
 
 
+INGLES_MODELO = """## In English
+
+LoRA adapter that turns a **restaurant menu + a free-text order in Brazilian Portuguese** into **validated JSON**: items,
+quantities, sizes, add-ons, removals, notes, and an explicit list of what is **not on the menu**.
+
+| System (same base model, same orders) | Synthetic test, exact match (n = 500) | External test, exact match (n = 150) | External, invented products |
+|---|---:|---:|---:|
+| Base model, zero-shot | 0.6% | 2.0% | 22.0% |
+| Base model, 3 examples in the prompt | 16.8% | 11.3% | 10.7% |
+| This adapter | 85.8% | 61.3% | 0.0% |
+| This adapter + guardrails | **86.2%** | **64.7%** | **0.0%** |
+
+- **Training data is 100% synthetic**, from a rule-based generator: 4,000 orders, labels correct by construction.
+- **The external test was written by another LLM and reviewed by hand. It is not made of real customer orders.** The drop
+  from 86% to 65% shows how much the model leans on the style of the generator.
+- **What still fails:** swapping an off-menu item for a similar one that exists, and changes that apply to only one unit
+  ("one of them without pickles"). The guardrails do not catch a wrong product that exists on the menu.
+- **Do not** close orders or charge customers without a human confirmation step.
+
+Trained in 110 minutes on one RTX 3060, with the process capped at 8 GB of VRAM.
+"""
+
+INGLES_DATASET = """## In English
+
+Informal food-delivery orders in Brazilian Portuguese, each with the restaurant menu and the label as JSON. A rule-based
+generator (seed 42) draws the order **structure first** and writes the text second, so labels are never inferred from
+text. No LLM wrote or labeled the default configuration.
+
+- **`default`**: 4,000 training, 500 validation and 500 test orders, on 180 menus from 6 store types. Products are split
+  60/20/20 between the three sets.
+- **`externo`**: 150 test orders on 6 separate menus, written by another LLM and reviewed by hand. They are **not** real
+  customer orders.
+- **Fields:** `pedido` is the order text, `cardapio` the menu, `rotulo` the label. `nao_encontrados` holds items that are
+  not on the menu and vague terms that fit several products.
+- **Known gaps:** no half-and-half pizzas, combos, corrections in mid-sentence or references to earlier orders. Hard cases
+  are more frequent than in real life: about 25% of the orders ask for something off the menu.
+"""
+
+
 def card_modelo(usuario: str, res: Path, github: str | None = None, space: str | None = None,
                 colab: str | None = None) -> str:
     return f"""---
@@ -169,13 +208,15 @@ datasets:
 
 # PedidoJSON PT-BR — Qwen2.5-1.5B-Instruct + LoRA
 
+{INGLES_MODELO}
+---
+
+## Em português
+
 Adaptador LoRA que transforma **cardápio + pedido em texto livre (pt-BR)** em **JSON validado**: itens, quantidades,
 tamanhos, adicionais/remoções, observações e uma lista explícita de itens **não encontrados** no cardápio.
 
 {links(usuario, github, space)}
-
-*English: LoRA adapter for Qwen2.5-1.5B-Instruct that extracts Brazilian-Portuguese food orders into schema-validated JSON
-given a menu. Trained on synthetic data only; evaluated against base zero-shot / few-shot and with guardrails.*
 
 {demo(usuario, colab)}
 
@@ -262,6 +303,11 @@ configs:
 __CONFIG_EXTERNO__---
 
 # PedidoJSON PT-BR — dados sintéticos
+
+{INGLES_DATASET}
+---
+
+## Em português
 
 Pedidos de delivery em português informal, cada um com o cardápio do estabelecimento e o rótulo em JSON
 {schema}. Usado para treinar [{usuario}/{REPO_MODELO}]({HF}/{usuario}/{REPO_MODELO}).
